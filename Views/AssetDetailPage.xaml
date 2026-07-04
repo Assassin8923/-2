@@ -1,0 +1,95 @@
+<Page x:Class="DigitalAssetManager.Views.AssetDetailPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+      mc:Ignorable="d"
+      d:DesignHeight="600" d:DesignWidth="800"
+      Background="{DynamicResource BackgroundBrush}">
+
+    <ScrollViewer Style="{DynamicResource ScrollViewerStyle}">
+        <Border Style="{DynamicResource CardStyle}" Margin="32">
+            <StackPanel>
+
+                <TextBlock x:Name="DetailTitle"
+                           Style="{DynamicResource PageTitleStyle}"
+                           Margin="0,0,0,24" />
+
+                <TextBlock Text="{DynamicResource AssetName}"
+                           Style="{DynamicResource LabelStyle}" />
+                <TextBox Text="{Binding Asset.Name, UpdateSourceTrigger=PropertyChanged, ValidatesOnDataErrors=True}"
+                         Style="{DynamicResource TextBoxStyle}"
+                         Margin="0,0,0,4" />
+                <TextBlock Text="{Binding NameError}"
+                           Foreground="{DynamicResource ValidationErrorBrush}"
+                           FontSize="12"
+                           Margin="0,0,0,12" />
+
+                <TextBlock Text="{DynamicResource Brand}"
+                           Style="{DynamicResource LabelStyle}" />
+                <TextBox Text="{Binding Asset.Brand, UpdateSourceTrigger=PropertyChanged, ValidatesOnDataErrors=True}"
+                         Style="{DynamicResource TextBoxStyle}"
+                         Margin="0,0,0,12" />
+
+                <TextBlock Text="{DynamicResource Category}"
+                           Style="{DynamicResource LabelStyle}" />
+                <ComboBox ItemsSource="{Binding Categories}"
+                          DisplayMemberPath="Name"
+                          SelectedValue="{Binding Asset.CategoryId}"
+                          SelectedValuePath="Id"
+                          Style="{DynamicResource ComboBoxStyle}"
+                          Margin="0,0,0,12" />
+
+                <TextBlock Text="{DynamicResource ModelName}"
+                           Style="{DynamicResource LabelStyle}" />
+                <TextBox Text="{Binding Asset.ModelName, UpdateSourceTrigger=PropertyChanged}"
+                         Style="{DynamicResource TextBoxStyle}"
+                         Margin="0,0,0,12" />
+
+                <TextBlock Text="{DynamicResource Price}"
+                           Style="{DynamicResource LabelStyle}" />
+                <TextBox Text="{Binding Asset.Price, UpdateSourceTrigger=LostFocus}"
+                         Style="{DynamicResource TextBoxStyle}"
+                         Margin="0,0,0,12" />
+
+                <TextBlock Text="{DynamicResource Quantity}"
+                           Style="{DynamicResource LabelStyle}" />
+                <TextBox Text="{Binding Asset.Quantity, UpdateSourceTrigger=LostFocus}"
+                         Style="{DynamicResource TextBoxStyle}"
+                         Margin="0,0,0,12" />
+
+                <TextBlock Text="{DynamicResource PurchaseDate}"
+                           Style="{DynamicResource LabelStyle}" />
+                <DatePicker SelectedDate="{Binding Asset.PurchaseDate}"
+                             Style="{DynamicResource DatePickerStyle}"
+                             Margin="0,0,0,12" />
+
+                <TextBlock Text="{DynamicResource Notes}"
+                           Style="{DynamicResource LabelStyle}" />
+                <TextBox Text="{Binding Asset.Notes, UpdateSourceTrigger=PropertyChanged}"
+                         Style="{DynamicResource TextBoxStyle}"
+                         Height="80"
+                         TextWrapping="Wrap"
+                         AcceptsReturn="True"
+                         Margin="0,0,0,12" />
+
+                <CheckBox IsChecked="{Binding Asset.IsFavorite}"
+                          Content="{DynamicResource IsFavorite}"
+                          Style="{DynamicResource CheckBoxStyle}"
+                          Margin="0,0,0,24" />
+
+                <WrapPanel>
+                    <Button Content="{DynamicResource Save}"
+                            Style="{DynamicResource PrimaryButtonStyle}"
+                            Width="140" Margin="0,0,12,0"
+                            Command="{Binding SaveCommand}" />
+                    <Button Content="{DynamicResource Cancel}"
+                            Style="{DynamicResource SecondaryButtonStyle}"
+                            Width="140"
+                            Command="{Binding CancelCommand}" />
+                </WrapPanel>
+
+            </StackPanel>
+        </Border>
+    </ScrollViewer>
+</Page>

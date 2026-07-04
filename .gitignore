@@ -1,0 +1,21 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+*.sln.docstates
+*.userprefs
+*.csproj.user
+
+## IDE
+.vs/
+*.swp
+*~
+
+## OS
+Thumbs.db
+.DS_Store
+
+## Logs
+*.log
+

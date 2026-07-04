@@ -1,0 +1,64 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:sys="clr-namespace:System;assembly=mscorlib">
+
+    <sys:String x:Key="NavHome">Головна</sys:String>
+    <sys:String x:Key="NavAssets">Активи</sys:String>
+    <sys:String x:Key="NavSettings">Налаштування</sys:String>
+    <sys:String x:Key="AppTitle">Менеджер активів брендів</sys:String>
+    <sys:String x:Key="Add">Додати</sys:String>
+    <sys:String x:Key="Edit">Редагувати</sys:String>
+    <sys:String x:Key="Delete">Видалити</sys:String>
+    <sys:String x:Key="Save">Зберегти</sys:String>
+    <sys:String x:Key="Cancel">Скасувати</sys:String>
+    <sys:String x:Key="Search">Пошук</sys:String>
+    <sys:String x:Key="Refresh">Оновити</sys:String>
+    <sys:String x:Key="Back">Назад</sys:String>
+    <sys:String x:Key="Confirm">Підтвердити</sys:String>
+    <sys:String x:Key="Close">Закрити</sys:String>
+
+    <sys:String x:Key="HomeTitle">Головна панель</sys:String>
+    <sys:String x:Key="HomeSubtitle">Ласкаво просимо до Менеджера активів брендів</sys:String>
+    <sys:String x:Key="TotalAssets">Всього активів</sys:String>
+    <sys:String x:Key="TotalCategories">Категорій</sys:String>
+    <sys:String x:Key="Favorites">Обране</sys:String>
+    <sys:String x:Key="TotalValue">Загальна вартість</sys:String>
+    <sys:String x:Key="TotalQuantity">Загальна кількість</sys:String>
+    <sys:String x:Key="UniqueBrands">Унікальних брендів</sys:String>
+    <sys:String x:Key="QuickActions">Швидкі дії</sys:String>
+
+    <sys:String x:Key="AssetsTitle">Управління активами</sys:String>
+    <sys:String x:Key="AllCategories">Всі категорії</sys:String>
+    <sys:String x:Key="AssetName">Назва</sys:String>
+    <sys:String x:Key="Brand">Бренд</sys:String>
+    <sys:String x:Key="Category">Категорія</sys:String>
+    <sys:String x:Key="ModelName">Модель</sys:String>
+    <sys:String x:Key="Price">Ціна</sys:String>
+    <sys:String x:Key="Quantity">Кількість</sys:String>
+    <sys:String x:Key="PurchaseDate">Дата придбання</sys:String>
+    <sys:String x:Key="Actions">Дії</sys:String>
+    <sys:String x:Key="NoAssetsFound">Активів не знайдено</sys:String>
+    <sys:String x:Key="ConfirmDelete">Ви впевнені, що хочете видалити цей актив?</sys:String>
+
+    <sys:String x:Key="AddAssetTitle">Додати новий актив</sys:String>
+    <sys:String x:Key="EditAssetTitle">Редагувати актив</sys:String>
+    <sys:String x:Key="Notes">Нотатки</sys:String>
+    <sys:String x:Key="IsFavorite">В обраному</sys:String>
+    <sys:String x:Key="NameRequired">Назва є обов'язковою</sys:String>
+    <sys:String x:Key="NameTooLong">Назва має бути не довшою за 100 символів</sys:String>
+
+    <sys:String x:Key="SettingsTitle">Налаштування</sys:String>
+    <sys:String x:Key="Language">Мова</sys:String>
+    <sys:String x:Key="Ukrainian">Українська</sys:String>
+    <sys:String x:Key="English">Англійська</sys:String>
+    <sys:String x:Key="Theme">Тема оформлення</sys:String>
+    <sys:String x:Key="DarkTheme">Темна тема</sys:String>
+    <sys:String x:Key="LightTheme">Світла тема</sys:String>
+    <sys:String x:Key="About">Про програму</sys:String>
+    <sys:String x:Key="AppVersion">Версія 1.0.0</sys:String>
+    <sys:String x:Key="AppDescription">Додаток для організації та збереження активів брендів (Apple, Samsung, Google тощо)</sys:String>
+
+    <sys:String x:Key="ValidationError">Помилка валідації</sys:String>
+    <sys:String x:Key="RequiredField">Це поле обов'язкове</sys:String>
+
+</ResourceDictionary>
